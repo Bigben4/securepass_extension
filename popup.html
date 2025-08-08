@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="popup.css"/>
+  <title>SecurePass Vault</title>
+</head>
+<body>
+  <div id="tabs">
+    <button onclick="showTab('vault')">🔐 Vault</button>
+    <button onclick="showTab('add')">➕ Add</button>
+  </div>
+  <div id="vaultTab" class="tab">
+    <h3>Unlock Vault</h3>
+    <input type="email" id="email" placeholder="Email"/>
+    <input type="password" id="master" placeholder="Master Password"/>
+    <button onclick="unlock()">Unlock</button>
+    <ul id="vaultList"></ul>
+  </div>
+  <div id="addTab" class="tab" style="display:none;">
+    <h3>Add Credential</h3>
+    <input id="site" placeholder="Site URL"/><br>
+    <input id="user" placeholder="Username"/><br>
+    <input id="pass" placeholder="Password"/><br>
+    <button onclick="addManual()">Save</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
